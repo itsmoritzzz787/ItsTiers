@@ -1911,6 +1911,10 @@
         "sword": {
           "tier": "HT3",
           "peakTier": "HT3"
+        },
+        "mace": {
+          "tier": "HT4",
+          "peakTier": "HT4"
         }
       }
     },
