@@ -955,9 +955,8 @@
           "retired": true
         },
         "spearmace": {
-          "tier": "LT2",
-          "peakTier": "LT2",
-          "retired": true
+          "tier": "HT3",
+          "peakTier": "LT2"
         },
         "mace": {
           "tier": "LT3",
