@@ -1754,6 +1754,16 @@
       }
     },
     {
+      "minecraft": "PepperKingPK",
+      "region": "EU",
+      "tiers": {
+        "mace": {
+          "tier": "LT4",
+          "peakTier": "LT4"
+        }
+      }
+    },
+    {
       "minecraft": "Pestilents",
       "region": "EU",
       "tiers": {
