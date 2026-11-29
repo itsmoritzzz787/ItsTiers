@@ -1986,6 +1986,16 @@
       }
     },
     {
+      "minecraft": "sillyjeww",
+      "region": "EU",
+      "tiers": {
+        "mace": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "Slyc__",
       "region": "EU",
       "tiers": {
