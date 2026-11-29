@@ -2621,25 +2621,15 @@
         "id": "og-vanila",
         "name": "OG Vanila",
         "icon": "https://subtiers.net/assets/og_vanilla-20260909.png"
-      }
-    ],
-    "active": {
-      "id": "og-vanila",
-      "name": "OG Vanila",
-      "icon": "https://subtiers.net/assets/og_vanilla-20260909.png",
-      "startedAt": "2026-11-15T01:58:56.943Z",
-      "endsAt": "2026-11-29T01:58:56.943Z"
-    },
-    "activeLtms": [
+      },
       {
-        "id": "og-vanila",
-        "name": "OG Vanila",
-        "icon": "https://subtiers.net/assets/og_vanilla-20260909.png",
-        "slot": 1,
-        "startedAt": "2026-11-15T01:58:56.943Z",
-        "endsAt": "2026-11-29T01:58:56.943Z"
+        "id": "trident",
+        "name": "Trident",
+        "icon": "https://subtiers.net/assets/trident-20260909.png"
       }
     ],
+    "active": null,
+    "activeLtms": [],
     "players": [
       {
         "minecraft": "1TREN",
