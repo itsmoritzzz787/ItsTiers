@@ -1454,6 +1454,10 @@
         "nethpot": {
           "tier": "HT3",
           "peakTier": "HT3"
+        },
+        "sword": {
+          "tier": "HT4",
+          "peakTier": "HT4"
         }
       }
     },
