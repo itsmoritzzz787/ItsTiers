@@ -1860,6 +1860,10 @@
         "crystal": {
           "tier": "LT4",
           "peakTier": "LT4"
+        },
+        "pot": {
+          "tier": "LT3",
+          "peakTier": "LT3"
         }
       }
     },
