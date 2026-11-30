@@ -2370,7 +2370,7 @@
       "tiers": {
         "mace": {
           "tier": "HT2",
-          "peakTier": "LT1"
+          "peakTier": "HT2"
         },
         "sword": {
           "tier": "LT3",
