@@ -2369,7 +2369,7 @@
       "region": "EU",
       "tiers": {
         "mace": {
-          "tier": "LT1",
+          "tier": "HT2",
           "peakTier": "LT1"
         },
         "sword": {
