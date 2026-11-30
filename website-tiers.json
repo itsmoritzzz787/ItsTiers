@@ -801,6 +801,16 @@
       }
     },
     {
+      "minecraft": "Hashmonai1",
+      "region": "EU",
+      "tiers": {
+        "spearmace": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "hhz678",
       "region": "EU",
       "tiers": {
@@ -1944,16 +1954,6 @@
         "mace": {
           "tier": "HT4",
           "peakTier": "HT4"
-        }
-      }
-    },
-    {
-      "minecraft": "ShabakAgent3",
-      "region": "EU",
-      "tiers": {
-        "spearmace": {
-          "tier": "LT3",
-          "peakTier": "LT3"
         }
       }
     },
