@@ -40,48 +40,6 @@
       }
     },
     {
-      "minecraft": "1TREN",
-      "region": "EU",
-      "tiers": {
-        "sword": {
-          "tier": "HT3",
-          "peakTier": "HT3"
-        },
-        "nethpot": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "spearmace": {
-          "tier": "LT4",
-          "peakTier": "LT4"
-        },
-        "pot": {
-          "tier": "HT4",
-          "peakTier": "LT3"
-        },
-        "axe": {
-          "tier": "HT5",
-          "peakTier": "HT5"
-        },
-        "smp": {
-          "tier": "LT4",
-          "peakTier": "LT4"
-        },
-        "crystal": {
-          "tier": "HT5",
-          "peakTier": "HT5"
-        },
-        "mace": {
-          "tier": "LT4",
-          "peakTier": "LT4"
-        },
-        "uhc": {
-          "tier": "LT5",
-          "peakTier": "LT5"
-        }
-      }
-    },
-    {
       "minecraft": "24ow",
       "region": "EU",
       "tiers": {
@@ -1023,7 +981,8 @@
       "tiers": {
         "mace": {
           "tier": "LT2",
-          "peakTier": "LT2"
+          "peakTier": "LT2",
+          "retired": true
         },
         "chaosmace": {
           "tier": "HT4",
@@ -2395,6 +2354,48 @@
         "pot": {
           "tier": "LT3",
           "peakTier": "LT3"
+        }
+      }
+    },
+    {
+      "minecraft": "weasey",
+      "region": "EU",
+      "tiers": {
+        "sword": {
+          "tier": "HT3",
+          "peakTier": "HT3"
+        },
+        "nethpot": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "spearmace": {
+          "tier": "LT4",
+          "peakTier": "LT4"
+        },
+        "pot": {
+          "tier": "HT4",
+          "peakTier": "LT3"
+        },
+        "axe": {
+          "tier": "HT5",
+          "peakTier": "HT5"
+        },
+        "smp": {
+          "tier": "LT4",
+          "peakTier": "LT4"
+        },
+        "crystal": {
+          "tier": "HT5",
+          "peakTier": "HT5"
+        },
+        "mace": {
+          "tier": "LT4",
+          "peakTier": "LT4"
+        },
+        "uhc": {
+          "tier": "LT5",
+          "peakTier": "LT5"
         }
       }
     },
