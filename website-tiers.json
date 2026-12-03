@@ -1901,6 +1901,16 @@
       }
     },
     {
+      "minecraft": "RemoteContrlol",
+      "region": "EU",
+      "tiers": {
+        "mace": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "Schmitt77",
       "region": "EU",
       "tiers": {
