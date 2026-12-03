@@ -932,11 +932,11 @@
       "tiers": {
         "crystal": {
           "tier": "HT3",
-          "peakTier": "LT2"
+          "peakTier": "HT3"
         },
         "sword": {
           "tier": "HT3",
-          "peakTier": "LT2"
+          "peakTier": "HT3"
         },
         "spearmace": {
           "tier": "HT3",
