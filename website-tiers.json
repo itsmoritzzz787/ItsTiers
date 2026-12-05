@@ -913,6 +913,16 @@
       }
     },
     {
+      "minecraft": "IRIISH",
+      "region": "EU",
+      "tiers": {
+        "sword": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "ItsFluffytime14",
       "region": "EU",
       "tiers": {
