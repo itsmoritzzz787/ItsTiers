@@ -2978,6 +2978,11 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-11-23T17:46:16.542Z"
+          },
+          "trident": {
+            "tier": "LT4",
+            "peakTier": "LT4",
+            "awardedAt": "2026-12-05T00:11:51.280Z"
           }
         }
       },
