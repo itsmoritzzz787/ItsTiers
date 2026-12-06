@@ -2626,6 +2626,10 @@
         "crystal": {
           "tier": "LT4",
           "peakTier": "LT4"
+        },
+        "sword": {
+          "tier": "LT4",
+          "peakTier": "LT4"
         }
       }
     }
