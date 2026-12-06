@@ -769,6 +769,16 @@
       }
     },
     {
+      "minecraft": "harrrowed",
+      "region": "EU",
+      "tiers": {
+        "crystal": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "Hashmonai1",
       "region": "EU",
       "tiers": {
