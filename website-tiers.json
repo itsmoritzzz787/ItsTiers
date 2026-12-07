@@ -1949,36 +1949,6 @@
       }
     },
     {
-      "minecraft": "shadowvibe443",
-      "region": "NA",
-      "tiers": {
-        "pot": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "smp": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "nethpot": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "sword": {
-          "tier": "HT4",
-          "peakTier": "HT4"
-        },
-        "uhc": {
-          "tier": "HT4",
-          "peakTier": "HT4"
-        },
-        "mace": {
-          "tier": "HT4",
-          "peakTier": "HT4"
-        }
-      }
-    },
-    {
       "minecraft": "ShieldlessStray",
       "region": "EU",
       "tiers": {
@@ -2386,6 +2356,36 @@
         "pot": {
           "tier": "LT3",
           "peakTier": "LT3"
+        }
+      }
+    },
+    {
+      "minecraft": "Wcooks",
+      "region": "NA",
+      "tiers": {
+        "pot": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "smp": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "nethpot": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "sword": {
+          "tier": "HT4",
+          "peakTier": "HT4"
+        },
+        "uhc": {
+          "tier": "HT4",
+          "peakTier": "HT4"
+        },
+        "mace": {
+          "tier": "HT4",
+          "peakTier": "HT4"
         }
       }
     },
