@@ -40,6 +40,16 @@
       }
     },
     {
+      "minecraft": "0qd_",
+      "region": "EU",
+      "tiers": {
+        "smp": {
+          "tier": "HT3",
+          "peakTier": "HT3"
+        }
+      }
+    },
+    {
       "minecraft": "24ow",
       "region": "EU",
       "tiers": {
