@@ -1841,6 +1841,16 @@
       }
     },
     {
+      "minecraft": "piercingxz",
+      "region": "EU",
+      "tiers": {
+        "spearmace": {
+          "tier": "LT4",
+          "peakTier": "LT4"
+        }
+      }
+    },
+    {
       "minecraft": "prequlol",
       "region": "EU",
       "tiers": {
