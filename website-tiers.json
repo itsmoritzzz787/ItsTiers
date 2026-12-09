@@ -615,6 +615,10 @@
         "spearmace": {
           "tier": "LT4",
           "peakTier": "LT4"
+        },
+        "crystal": {
+          "tier": "HT4",
+          "peakTier": "HT4"
         }
       }
     },
