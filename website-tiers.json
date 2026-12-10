@@ -3229,6 +3229,26 @@
             "tier": "HT3",
             "peakTier": "HT3",
             "awardedAt": "2026-12-10T20:41:43.075Z"
+          },
+          "creeper": {
+            "tier": "HT3",
+            "peakTier": "HT3",
+            "awardedAt": "2026-12-10T20:44:04.146Z"
+          },
+          "speed": {
+            "tier": "HT3",
+            "peakTier": "HT3",
+            "awardedAt": "2026-12-10T20:44:17.012Z"
+          },
+          "debuff": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-10T20:44:34.649Z"
+          },
+          "og-vanila": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-10T20:44:42.897Z"
           }
         }
       },
