@@ -482,6 +482,10 @@
         "mace": {
           "tier": "HT5",
           "peakTier": "HT5"
+        },
+        "smp": {
+          "tier": "LT3",
+          "peakTier": "LT3"
         }
       }
     },
