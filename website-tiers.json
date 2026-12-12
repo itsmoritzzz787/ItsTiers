@@ -464,6 +464,16 @@
       }
     },
     {
+      "minecraft": "egoles",
+      "region": "EU",
+      "tiers": {
+        "pot": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "Elias117347",
       "region": "EU",
       "tiers": {
