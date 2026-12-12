@@ -68,6 +68,16 @@
       }
     },
     {
+      "minecraft": "4pmd",
+      "region": "EU",
+      "tiers": {
+        "pot": {
+          "tier": "HT4",
+          "peakTier": "HT4"
+        }
+      }
+    },
+    {
       "minecraft": "67kz",
       "region": "EU",
       "tiers": {
