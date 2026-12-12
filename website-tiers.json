@@ -236,6 +236,16 @@
       }
     },
     {
+      "minecraft": "Ben1808",
+      "region": "EU",
+      "tiers": {
+        "uhc": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "biscoffbread",
       "region": "EU",
       "tiers": {
