@@ -2903,6 +2903,17 @@
         }
       },
       {
+        "minecraft": "egoles",
+        "region": "EU",
+        "results": {
+          "trident": {
+            "tier": "HT4",
+            "peakTier": "HT4",
+            "awardedAt": "2026-12-12T13:24:52.974Z"
+          }
+        }
+      },
+      {
         "minecraft": "Ginoski",
         "region": "EU",
         "results": {
