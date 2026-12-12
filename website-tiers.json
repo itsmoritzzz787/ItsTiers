@@ -1759,6 +1759,16 @@
       }
     },
     {
+      "minecraft": "Nohjoh",
+      "region": "EU",
+      "tiers": {
+        "mace": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "nuuhx",
       "region": "EU",
       "tiers": {
