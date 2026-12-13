@@ -2819,10 +2819,30 @@
         "id": "trident",
         "name": "Trident",
         "icon": "https://subtiers.net/assets/trident-20260909.png"
+      },
+      {
+        "id": "rocket-mace",
+        "name": "Rocket Mace",
+        "icon": "https://msm.macepvp.site/modes/rocket-mace.png"
       }
     ],
-    "active": null,
-    "activeLtms": [],
+    "active": {
+      "id": "rocket-mace",
+      "name": "Rocket Mace",
+      "icon": "https://msm.macepvp.site/modes/rocket-mace.png",
+      "startedAt": "2026-12-13T16:48:24.463Z",
+      "endsAt": "2026-12-27T16:48:24.463Z"
+    },
+    "activeLtms": [
+      {
+        "id": "rocket-mace",
+        "name": "Rocket Mace",
+        "icon": "https://msm.macepvp.site/modes/rocket-mace.png",
+        "slot": 1,
+        "startedAt": "2026-12-13T16:48:24.463Z",
+        "endsAt": "2026-12-27T16:48:24.463Z"
+      }
+    ],
     "players": [
       {
         "minecraft": "Anonimowy0",
