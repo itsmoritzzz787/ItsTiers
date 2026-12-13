@@ -2824,6 +2824,11 @@
         "id": "rocket-mace",
         "name": "Rocket Mace",
         "icon": "https://msm.macepvp.site/modes/rocket-mace.png"
+      },
+      {
+        "id": "cart",
+        "name": "Cart",
+        "icon": "https://subtiers.net/assets/minecart-20260909-v2.png"
       }
     ],
     "active": {
@@ -2841,6 +2846,14 @@
         "slot": 1,
         "startedAt": "2026-12-13T18:21:13.712Z",
         "endsAt": "2027-01-12T18:21:13.712Z"
+      },
+      {
+        "id": "cart",
+        "name": "Cart",
+        "icon": "https://subtiers.net/assets/minecart-20260909-v2.png",
+        "slot": 2,
+        "startedAt": "2026-12-13T18:22:37.449Z",
+        "endsAt": "2027-01-12T18:22:37.449Z"
       }
     ],
     "players": [
@@ -3208,6 +3221,11 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-11-30T21:03:07.391Z"
+          },
+          "cart": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-13T18:26:01.640Z"
           }
         }
       },
