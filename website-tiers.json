@@ -2057,6 +2057,10 @@
         "mace": {
           "tier": "LT3",
           "peakTier": "LT3"
+        },
+        "smp": {
+          "tier": "HT5",
+          "peakTier": "HT5"
         }
       }
     },
@@ -2817,23 +2821,8 @@
         "icon": "https://subtiers.net/assets/trident-20260909.png"
       }
     ],
-    "active": {
-      "id": "trident",
-      "name": "Trident",
-      "icon": "https://subtiers.net/assets/trident-20260909.png",
-      "startedAt": "2026-11-29T16:12:24.087Z",
-      "endsAt": "2026-12-13T16:12:24.087Z"
-    },
-    "activeLtms": [
-      {
-        "id": "trident",
-        "name": "Trident",
-        "icon": "https://subtiers.net/assets/trident-20260909.png",
-        "slot": 1,
-        "startedAt": "2026-11-29T16:12:24.087Z",
-        "endsAt": "2026-12-13T16:12:24.087Z"
-      }
-    ],
+    "active": null,
+    "activeLtms": [],
     "players": [
       {
         "minecraft": "Anonimowy0",
