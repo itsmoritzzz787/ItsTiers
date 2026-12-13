@@ -2976,6 +2976,17 @@
         }
       },
       {
+        "minecraft": "Federsplitter",
+        "region": "EU",
+        "results": {
+          "trident": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-13T18:32:14.920Z"
+          }
+        }
+      },
+      {
         "minecraft": "Ginoski",
         "region": "EU",
         "results": {
@@ -3071,6 +3082,11 @@
             "tier": "LT4",
             "peakTier": "HT4",
             "awardedAt": "2026-12-02T18:01:25.007Z"
+          },
+          "cart": {
+            "tier": "LT4",
+            "peakTier": "LT4",
+            "awardedAt": "2026-12-13T18:29:19.138Z"
           }
         }
       },
@@ -3134,6 +3150,11 @@
             "tier": "HT3",
             "peakTier": "HT3",
             "awardedAt": "2026-11-27T18:11:44.530Z"
+          },
+          "cart": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-13T18:29:07.845Z"
           }
         }
       },
@@ -3372,6 +3393,11 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-12-10T20:44:42.897Z"
+          },
+          "cart": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-13T18:31:55.576Z"
           }
         }
       },
