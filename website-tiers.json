@@ -3215,6 +3215,11 @@
             "tier": "LT4",
             "peakTier": "LT4",
             "awardedAt": "2026-12-05T00:11:51.280Z"
+          },
+          "cart": {
+            "tier": "LT5",
+            "peakTier": "LT5",
+            "awardedAt": "2026-12-15T20:39:29.482Z"
           }
         }
       },
