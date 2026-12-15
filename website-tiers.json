@@ -430,6 +430,16 @@
       }
     },
     {
+      "minecraft": "coolinator2014",
+      "region": "EU",
+      "tiers": {
+        "mace": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "cutie_kit",
       "region": "EU",
       "tiers": {
