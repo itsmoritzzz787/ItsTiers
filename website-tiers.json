@@ -140,8 +140,8 @@
           "peakTier": "LT4"
         },
         "pot": {
-          "tier": "LT4",
-          "peakTier": "LT4"
+          "tier": "HT4",
+          "peakTier": "HT4"
         },
         "axe": {
           "tier": "LT3",
