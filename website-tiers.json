@@ -1417,8 +1417,8 @@
           "peakTier": "LT3"
         },
         "smp": {
-          "tier": "LT3",
-          "peakTier": "LT3"
+          "tier": "LT4",
+          "peakTier": "LT4"
         }
       }
     },
