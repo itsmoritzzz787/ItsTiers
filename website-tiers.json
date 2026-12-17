@@ -2405,6 +2405,22 @@
         "crystal": {
           "tier": "LT3",
           "peakTier": "LT3"
+        },
+        "pot": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "nethpot": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "smp": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "mace": {
+          "tier": "HT4",
+          "peakTier": "HT4"
         }
       }
     },
@@ -3566,6 +3582,37 @@
             "tier": "LT5",
             "peakTier": "LT5",
             "awardedAt": "2026-11-20T21:09:02.082Z"
+          }
+        }
+      },
+      {
+        "minecraft": "Twnners",
+        "region": "EU",
+        "results": {
+          "diamond-smp": {
+            "tier": "LT3",
+            "peakTier": "HT3",
+            "awardedAt": "2026-12-17T21:56:01.567Z"
+          },
+          "og-vanila": {
+            "tier": "LT3",
+            "peakTier": "HT3",
+            "awardedAt": "2026-12-17T21:56:12.540Z"
+          },
+          "speed": {
+            "tier": "LT3",
+            "peakTier": "HT3",
+            "awardedAt": "2026-12-17T21:56:26.062Z"
+          },
+          "trident": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-17T21:56:35.024Z"
+          },
+          "cart": {
+            "tier": "LT3",
+            "peakTier": "HT3",
+            "awardedAt": "2026-12-17T21:56:48.918Z"
           }
         }
       },
