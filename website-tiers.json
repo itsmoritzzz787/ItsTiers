@@ -2059,7 +2059,7 @@
       "region": "EU",
       "tiers": {
         "mace": {
-          "tier": "LT2",
+          "tier": "LT3",
           "peakTier": "LT2"
         }
       }
