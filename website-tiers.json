@@ -1412,14 +1412,6 @@
       "minecraft": "Laqer",
       "region": "EU",
       "tiers": {
-        "crystal": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "pot": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
         "nethpot": {
           "tier": "LT3",
           "peakTier": "LT3"
