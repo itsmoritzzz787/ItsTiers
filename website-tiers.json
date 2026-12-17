@@ -3161,7 +3161,7 @@
         "results": {
           "diamond-op": {
             "tier": "LT3",
-            "peakTier": "LT2",
+            "peakTier": "LT3",
             "awardedAt": "2026-12-17T19:04:49.536Z"
           },
           "debuff": {
@@ -3175,14 +3175,14 @@
             "awardedAt": "2026-10-03T19:05:19.699Z"
           },
           "speed": {
-            "tier": "HT3",
-            "peakTier": "HT3",
-            "awardedAt": "2026-10-03T20:30:16.163Z"
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-17T19:05:39.080Z"
           },
           "og-vanila": {
-            "tier": "HT3",
-            "peakTier": "HT3",
-            "awardedAt": "2026-11-27T18:11:44.530Z"
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-17T19:05:31.602Z"
           },
           "cart": {
             "tier": "LT3",
