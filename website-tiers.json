@@ -2395,6 +2395,20 @@
       }
     },
     {
+      "minecraft": "Twnners",
+      "region": "EU",
+      "tiers": {
+        "axe": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "crystal": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "TwyCole",
       "region": "EU",
       "tiers": {
