@@ -78,6 +78,10 @@
         "nethpot": {
           "tier": "LT3",
           "peakTier": "HT3"
+        },
+        "smp": {
+          "tier": "LT3",
+          "peakTier": "LT3"
         }
       }
     },
