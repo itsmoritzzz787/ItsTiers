@@ -1063,7 +1063,7 @@
           "retired": true
         },
         "smp": {
-          "tier": "HT3",
+          "tier": "LT3",
           "peakTier": "HT3"
         },
         "pot": {
