@@ -19,7 +19,7 @@
     sword: 'https://tiermaker.com/images/media/template_images/2024/16172991/mctiers--subtiers-gamemodes-16172991/sword.png',
     axe: 'https://tiermaker.com/images/media/template_images/2024/16172991/mctiers--subtiers-gamemodes-16172991/axe.png',
     mace: 'https://tiermaker.com/images/media/template_images/2024/16172991/mctiers--subtiers-gamemodes-16172991/mace.png',
-    chaosmace: 'https://subtiers.net/assets/trident-1c1a3e5a.svg',
+    chaosmace: 'https://larptiers.xyz/tier_icons/chaosmace.svg',
     spearmace: 'https://mctiers.net/tier_icons/spear.png'
   });
   const MODE_LABELS = Object.freeze({
