@@ -1344,11 +1344,11 @@
         },
         "uhc": {
           "tier": "LT3",
-          "peakTier": "HT3"
+          "peakTier": "LT3"
         },
         "smp": {
           "tier": "LT3",
-          "peakTier": "HT3"
+          "peakTier": "LT3"
         },
         "chaosmace": {
           "tier": "LT3",
@@ -2964,25 +2964,10 @@
             "peakTier": "LT3",
             "awardedAt": "2026-10-11T14:06:27.880Z"
           },
-          "speed": {
-            "tier": "LT3",
-            "peakTier": "LT3",
-            "awardedAt": "2026-10-17T21:16:08.570Z"
-          },
           "lightspeed-mace": {
             "tier": "HT4",
             "peakTier": "HT4",
             "awardedAt": "2026-10-24T00:51:45.557Z"
-          },
-          "creeper": {
-            "tier": "LT3",
-            "peakTier": "LT3",
-            "awardedAt": "2026-11-01T01:19:56.937Z"
-          },
-          "og-vanila": {
-            "tier": "LT3",
-            "peakTier": "LT3",
-            "awardedAt": "2026-11-27T17:56:37.625Z"
           }
         }
       },
@@ -3211,11 +3196,6 @@
         "minecraft": "kasnnn",
         "region": "NA",
         "results": {
-          "diamond-op": {
-            "tier": "LT3",
-            "peakTier": "LT3",
-            "awardedAt": "2026-12-17T19:04:49.536Z"
-          },
           "debuff": {
             "tier": "LT4",
             "peakTier": "LT4",
@@ -3225,21 +3205,6 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-10-03T19:05:19.699Z"
-          },
-          "speed": {
-            "tier": "LT3",
-            "peakTier": "LT3",
-            "awardedAt": "2026-12-17T19:05:39.080Z"
-          },
-          "og-vanila": {
-            "tier": "LT3",
-            "peakTier": "LT3",
-            "awardedAt": "2026-12-17T19:05:31.602Z"
-          },
-          "cart": {
-            "tier": "LT3",
-            "peakTier": "LT3",
-            "awardedAt": "2026-12-13T18:29:07.845Z"
           }
         }
       },
