@@ -3048,17 +3048,32 @@
           "speed": {
             "tier": "HT3",
             "peakTier": "HT3",
-            "awardedAt": "2026-11-23T12:50:30.869Z"
+            "awardedAt": "2026-12-21T22:27:51.605Z"
           },
           "og-vanila": {
             "tier": "LT3",
             "peakTier": "LT3",
-            "awardedAt": "2026-11-23T12:50:56.230Z"
+            "awardedAt": "2026-12-21T22:28:09.528Z"
           },
           "creeper": {
             "tier": "LT4",
             "peakTier": "LT4",
             "awardedAt": "2026-12-21T22:27:23.174Z"
+          },
+          "debuff": {
+            "tier": "HT5",
+            "peakTier": "HT5",
+            "awardedAt": "2026-12-21T22:27:38.955Z"
+          },
+          "trident": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2026-12-21T22:28:16.793Z"
+          },
+          "diamond-smp": {
+            "tier": "HT4",
+            "peakTier": "HT4",
+            "awardedAt": "2026-12-21T22:28:33.679Z"
           }
         }
       },
