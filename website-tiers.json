@@ -1336,7 +1336,7 @@
         },
         "pot": {
           "tier": "LT3",
-          "peakTier": "HT3"
+          "peakTier": "LT3"
         },
         "nethpot": {
           "tier": "LT3",
@@ -2959,11 +2959,6 @@
         "minecraft": "ChristmasMeower",
         "region": "EU",
         "results": {
-          "diamond-smp": {
-            "tier": "LT3",
-            "peakTier": "LT3",
-            "awardedAt": "2026-10-11T14:06:27.880Z"
-          },
           "lightspeed-mace": {
             "tier": "HT4",
             "peakTier": "HT4",
@@ -3200,11 +3195,6 @@
             "tier": "LT4",
             "peakTier": "LT4",
             "awardedAt": "2026-10-01T20:13:53.197Z"
-          },
-          "diamond-smp": {
-            "tier": "LT3",
-            "peakTier": "LT3",
-            "awardedAt": "2026-10-03T19:05:19.699Z"
           }
         }
       },
