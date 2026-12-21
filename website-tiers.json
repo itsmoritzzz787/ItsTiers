@@ -2896,6 +2896,17 @@
     ],
     "players": [
       {
+        "minecraft": "__Dolphn",
+        "region": "EU",
+        "results": {
+          "diamond-op": {
+            "tier": "HT4",
+            "peakTier": "LT3",
+            "awardedAt": "2026-09-24T17:59:17.389Z"
+          }
+        }
+      },
+      {
         "minecraft": "Anonimowy0",
         "region": "EU",
         "results": {
@@ -2918,17 +2929,6 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-12-16T18:11:40.429Z"
-          }
-        }
-      },
-      {
-        "minecraft": "Art_th3_clown",
-        "region": "EU",
-        "results": {
-          "diamond-op": {
-            "tier": "HT4",
-            "peakTier": "LT3",
-            "awardedAt": "2026-09-24T17:59:17.389Z"
           }
         }
       },
