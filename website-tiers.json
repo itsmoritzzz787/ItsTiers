@@ -1612,7 +1612,8 @@
         },
         "smp": {
           "tier": "LT2",
-          "peakTier": "LT2"
+          "peakTier": "LT2",
+          "retired": true
         },
         "chaosmace": {
           "tier": "LT2",
