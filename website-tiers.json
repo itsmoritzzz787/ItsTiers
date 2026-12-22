@@ -1043,8 +1043,7 @@
       "tiers": {
         "crystal": {
           "tier": "HT3",
-          "peakTier": "LT2",
-          "retired": true
+          "peakTier": "LT2"
         },
         "sword": {
           "tier": "LT3",
