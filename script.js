@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const DATA_URL = './website-tiers.json';
-  const MODES = ['crystal', 'uhc', 'pot', 'nethpot', 'smp', 'sword', 'axe', 'mace', 'chaosmace', 'spearmace'];
+  const MODES = ['crystal', 'uhc', 'pot', 'nethpot', 'smp', 'sword', 'axe', 'mace', 'spearmace'];
   const TITLES = [
     { minimum: 400, id: 'grandmaster', name: 'Combat Grandmaster', description: 'Obtained 400+ total points.' },
     { minimum: 250, id: 'master', name: 'Combat Master', description: 'Obtained 250+ total points.' },
