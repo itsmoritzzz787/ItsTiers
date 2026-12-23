@@ -19,13 +19,11 @@
     sword: 'https://tiermaker.com/images/media/template_images/2024/16172991/mctiers--subtiers-gamemodes-16172991/sword.png',
     axe: 'https://tiermaker.com/images/media/template_images/2024/16172991/mctiers--subtiers-gamemodes-16172991/axe.png',
     mace: 'https://tiermaker.com/images/media/template_images/2024/16172991/mctiers--subtiers-gamemodes-16172991/mace.png',
-    chaosmace: 'https://larptiers.xyz/tier_icons/chaosmace.svg',
     spearmace: 'https://mctiers.net/tier_icons/spear.png'
   });
   const MODE_LABELS = Object.freeze({
     crystal: 'Crystal', uhc: 'UHC', pot: 'Pot', nethpot: 'NethPot',
-    smp: 'SMP', sword: 'Sword', axe: 'Axe', mace: 'Mace',
-    chaosmace: 'ChaosMace', spearmace: 'Spear Mace'
+    smp: 'SMP', sword: 'Sword', axe: 'Axe', mace: 'Mace', spearmace: 'Spear Mace'
   });
   const own = (object, key) => Object.prototype.hasOwnProperty.call(object, key);
   const isRecord = value => value !== null && typeof value === 'object' && !Array.isArray(value);
