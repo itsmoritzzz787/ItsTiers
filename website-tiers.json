@@ -161,10 +161,6 @@
           "tier": "LT2",
           "peakTier": "LT2"
         },
-        "chaosmace": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
         "crystal": {
           "tier": "LT3",
           "peakTier": "LT3"
@@ -323,10 +319,6 @@
       "minecraft": "certifiedrid",
       "region": "NA",
       "tiers": {
-        "chaosmace": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
         "crystal": {
           "tier": "LT3",
           "peakTier": "LT3"
@@ -414,10 +406,6 @@
         "axe": {
           "tier": "LT3",
           "peakTier": "LT3"
-        },
-        "chaosmace": {
-          "tier": "LT3",
-          "peakTier": "LT3"
         }
       }
     },
@@ -491,10 +479,6 @@
           "tier": "LT4",
           "peakTier": "LT4"
         },
-        "chaosmace": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
         "axe": {
           "tier": "HT4",
           "peakTier": "HT4"
@@ -526,10 +510,6 @@
           "peakTier": "LT3"
         },
         "axe": {
-          "tier": "HT4",
-          "peakTier": "HT4"
-        },
-        "chaosmace": {
           "tier": "HT4",
           "peakTier": "HT4"
         },
@@ -572,10 +552,6 @@
         "spearmace": {
           "tier": "HT4",
           "peakTier": "HT4"
-        },
-        "chaosmace": {
-          "tier": "HT5",
-          "peakTier": "HT5"
         },
         "mace": {
           "tier": "HT5",
@@ -620,10 +596,6 @@
         "uhc": {
           "tier": "LT3",
           "peakTier": "LT3"
-        },
-        "chaosmace": {
-          "tier": "HT4",
-          "peakTier": "HT4"
         },
         "spearmace": {
           "tier": "HT4",
@@ -741,10 +713,6 @@
         },
         "spearmace": {
           "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "chaosmace": {
-          "tier": "HT4",
           "peakTier": "LT3"
         },
         "mace": {
@@ -1060,11 +1028,6 @@
           "tier": "HT3",
           "peakTier": "LT2"
         },
-        "chaosmace": {
-          "tier": "LT2",
-          "peakTier": "LT2",
-          "retired": true
-        },
         "smp": {
           "tier": "LT3",
           "peakTier": "HT3"
@@ -1095,10 +1058,6 @@
           "tier": "LT2",
           "peakTier": "LT2",
           "retired": true
-        },
-        "chaosmace": {
-          "tier": "HT4",
-          "peakTier": "HT4"
         },
         "spearmace": {
           "tier": "LT3",
@@ -1161,10 +1120,6 @@
           "peakTier": "LT4"
         },
         "mace": {
-          "tier": "HT5",
-          "peakTier": "HT5"
-        },
-        "chaosmace": {
           "tier": "HT5",
           "peakTier": "HT5"
         },
@@ -1268,10 +1223,6 @@
           "tier": "HT4",
           "peakTier": "HT4"
         },
-        "chaosmace": {
-          "tier": "HT4",
-          "peakTier": "HT4"
-        },
         "spearmace": {
           "tier": "HT5",
           "peakTier": "HT5"
@@ -1297,10 +1248,6 @@
         "sword": {
           "tier": "LT4",
           "peakTier": "LT3"
-        },
-        "chaosmace": {
-          "tier": "HT5",
-          "peakTier": "HT5"
         },
         "pot": {
           "tier": "HT5",
@@ -1349,10 +1296,6 @@
           "peakTier": "LT3"
         },
         "smp": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "chaosmace": {
           "tier": "LT3",
           "peakTier": "LT3"
         },
@@ -1465,10 +1408,6 @@
           "tier": "LT4",
           "peakTier": "HT4"
         },
-        "chaosmace": {
-          "tier": "LT3",
-          "peakTier": "HT3"
-        },
         "crystal": {
           "tier": "LT4",
           "peakTier": "LT4"
@@ -1508,10 +1447,6 @@
         "mace": {
           "tier": "LT4",
           "peakTier": "LT4"
-        },
-        "chaosmace": {
-          "tier": "HT5",
-          "peakTier": "HT5"
         },
         "sword": {
           "tier": "LT4",
@@ -1581,10 +1516,6 @@
           "tier": "LT4",
           "peakTier": "LT4"
         },
-        "chaosmace": {
-          "tier": "LT4",
-          "peakTier": "LT4"
-        },
         "crystal": {
           "tier": "HT5",
           "peakTier": "HT5"
@@ -1628,10 +1559,6 @@
           "peakTier": "LT2",
           "retired": true
         },
-        "chaosmace": {
-          "tier": "LT2",
-          "peakTier": "LT2"
-        },
         "spearmace": {
           "tier": "LT3",
           "peakTier": "LT3"
@@ -1661,10 +1588,6 @@
         "nethpot": {
           "tier": "LT3",
           "peakTier": "LT3"
-        },
-        "chaosmace": {
-          "tier": "LT4",
-          "peakTier": "LT4"
         },
         "sword": {
           "tier": "LT3",
@@ -1722,11 +1645,6 @@
         "spearmace": {
           "tier": "LT3",
           "peakTier": "LT3"
-        },
-        "chaosmace": {
-          "tier": "LT2",
-          "peakTier": "LT2",
-          "retired": true
         },
         "sword": {
           "tier": "LT3",
@@ -1825,10 +1743,6 @@
         "smp": {
           "tier": "HT5",
           "peakTier": "HT5"
-        },
-        "chaosmace": {
-          "tier": "HT4",
-          "peakTier": "HT4"
         },
         "spearmace": {
           "tier": "HT5",
@@ -2005,10 +1919,6 @@
         "mace": {
           "tier": "HT4",
           "peakTier": "HT3"
-        },
-        "chaosmace": {
-          "tier": "HT4",
-          "peakTier": "HT4"
         },
         "crystal": {
           "tier": "LT3",
@@ -2236,10 +2146,6 @@
           "tier": "HT3",
           "peakTier": "HT3"
         },
-        "chaosmace": {
-          "tier": "HT4",
-          "peakTier": "HT4"
-        },
         "mace": {
           "tier": "HT4",
           "peakTier": "HT4"
@@ -2405,10 +2311,6 @@
         "pot": {
           "tier": "LT4",
           "peakTier": "LT4"
-        },
-        "chaosmace": {
-          "tier": "HT4",
-          "peakTier": "HT4"
         },
         "smp": {
           "tier": "HT5",
@@ -2743,10 +2645,6 @@
           "tier": "LT3",
           "peakTier": "LT3"
         },
-        "chaosmace": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
         "crystal": {
           "tier": "LT3",
           "peakTier": "LT3"
@@ -2881,6 +2779,11 @@
         "id": "cart",
         "name": "Cart",
         "icon": "https://subtiers.net/assets/minecart-20260909-v2.png"
+      },
+      {
+        "id": "chaosmace",
+        "name": "ChaosMace",
+        "icon": "https://larptiers.xyz/tier_icons/chaosmace.svg"
       }
     ],
     "active": {
@@ -2943,6 +2846,10 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-12-16T18:11:40.429Z"
+          },
+          "chaosmace": {
+            "tier": "LT3",
+            "peakTier": "LT3"
           }
         }
       },
@@ -2976,6 +2883,10 @@
             "tier": "HT3",
             "peakTier": "HT3",
             "awardedAt": "2026-10-20T02:10:51.369Z"
+          },
+          "chaosmace": {
+            "tier": "LT3",
+            "peakTier": "LT3"
           }
         }
       },
@@ -2987,6 +2898,10 @@
             "tier": "HT4",
             "peakTier": "HT4",
             "awardedAt": "2026-10-24T00:51:45.557Z"
+          },
+          "chaosmace": {
+            "tier": "LT3",
+            "peakTier": "LT3"
           }
         }
       },
@@ -3009,6 +2924,10 @@
             "tier": "HT5",
             "peakTier": "HT5",
             "awardedAt": "2026-10-22T19:37:33.392Z"
+          },
+          "chaosmace": {
+            "tier": "LT3",
+            "peakTier": "LT3"
           }
         }
       },
@@ -3020,6 +2939,10 @@
             "tier": "HT4",
             "peakTier": "HT4",
             "awardedAt": "2026-12-12T13:24:52.974Z"
+          },
+          "chaosmace": {
+            "tier": "HT4",
+            "peakTier": "HT4"
           }
         }
       },
@@ -3042,6 +2965,10 @@
             "tier": "HT4",
             "peakTier": "LT3",
             "awardedAt": "2026-10-25T03:48:22.566Z"
+          },
+          "chaosmace": {
+            "tier": "HT4",
+            "peakTier": "LT3"
           }
         }
       },
@@ -3160,6 +3087,11 @@
             "tier": "HT4",
             "peakTier": "HT4",
             "awardedAt": "2026-12-21T00:19:11.574Z"
+          },
+          "chaosmace": {
+            "tier": "LT2",
+            "peakTier": "LT2",
+            "retired": true
           }
         }
       },
@@ -3181,6 +3113,10 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-12-13T18:01:22.131Z"
+          },
+          "chaosmace": {
+            "tier": "HT4",
+            "peakTier": "HT4"
           }
         }
       },
@@ -3197,6 +3133,10 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-11-07T21:09:21.772Z"
+          },
+          "chaosmace": {
+            "tier": "HT4",
+            "peakTier": "HT4"
           }
         }
       },
@@ -3208,6 +3148,10 @@
             "tier": "HT5",
             "peakTier": "HT5",
             "awardedAt": "2026-10-18T21:13:55.540Z"
+          },
+          "chaosmace": {
+            "tier": "HT5",
+            "peakTier": "HT5"
           }
         }
       },
@@ -3219,6 +3163,10 @@
             "tier": "LT4",
             "peakTier": "LT4",
             "awardedAt": "2026-10-01T20:13:53.197Z"
+          },
+          "chaosmace": {
+            "tier": "LT3",
+            "peakTier": "LT3"
           }
         }
       },
@@ -3281,6 +3229,10 @@
             "tier": "LT5",
             "peakTier": "LT5",
             "awardedAt": "2026-12-15T20:39:29.482Z"
+          },
+          "chaosmace": {
+            "tier": "LT3",
+            "peakTier": "HT3"
           }
         }
       },
@@ -3327,6 +3279,10 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-12-13T18:26:01.640Z"
+          },
+          "chaosmace": {
+            "tier": "LT2",
+            "peakTier": "LT2"
           }
         }
       },
@@ -3358,6 +3314,10 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-11-29T21:23:08.872Z"
+          },
+          "chaosmace": {
+            "tier": "LT4",
+            "peakTier": "LT4"
           }
         }
       },
@@ -3415,6 +3375,11 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-12-20T16:55:19.978Z"
+          },
+          "chaosmace": {
+            "tier": "LT2",
+            "peakTier": "LT2",
+            "retired": true
           }
         }
       },
@@ -3478,6 +3443,10 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-10-18T21:45:44.382Z"
+          },
+          "chaosmace": {
+            "tier": "HT4",
+            "peakTier": "HT4"
           }
         }
       },
@@ -3546,6 +3515,10 @@
             "tier": "LT4",
             "peakTier": "LT4",
             "awardedAt": "2026-12-21T23:42:18.180Z"
+          },
+          "chaosmace": {
+            "tier": "HT4",
+            "peakTier": "HT4"
           }
         }
       },
@@ -3609,6 +3582,10 @@
             "tier": "LT5",
             "peakTier": "LT5",
             "awardedAt": "2026-11-20T21:09:02.082Z"
+          },
+          "chaosmace": {
+            "tier": "HT4",
+            "peakTier": "HT4"
           }
         }
       },
@@ -3698,6 +3675,10 @@
             "tier": "HT4",
             "peakTier": "HT4",
             "awardedAt": "2026-11-29T22:34:59.028Z"
+          },
+          "chaosmace": {
+            "tier": "LT3",
+            "peakTier": "LT3"
           }
         }
       },
@@ -3725,6 +3706,66 @@
             "tier": "LT4",
             "peakTier": "LT4",
             "awardedAt": "2026-12-06T15:51:02.876Z"
+          }
+        }
+      },
+      {
+        "minecraft": "emielie14",
+        "region": "EU",
+        "results": {
+          "chaosmace": {
+            "tier": "HT5",
+            "peakTier": "HT5"
+          }
+        }
+      },
+      {
+        "minecraft": "ExPuma",
+        "region": "EU",
+        "results": {
+          "chaosmace": {
+            "tier": "HT4",
+            "peakTier": "HT4"
+          }
+        }
+      },
+      {
+        "minecraft": "ItzSncw",
+        "region": "EU",
+        "results": {
+          "chaosmace": {
+            "tier": "HT5",
+            "peakTier": "HT5"
+          }
+        }
+      },
+      {
+        "minecraft": "LLoyd_the_M",
+        "region": "EU",
+        "results": {
+          "chaosmace": {
+            "tier": "HT5",
+            "peakTier": "HT5"
+          }
+        }
+      },
+      {
+        "minecraft": "lozk00",
+        "region": "EU",
+        "results": {
+          "chaosmace": {
+            "tier": "LT4",
+            "peakTier": "LT4"
+          }
+        }
+      },
+      {
+        "minecraft": "MrmedoMC",
+        "region": "EU",
+        "results": {
+          "chaosmace": {
+            "tier": "HT4",
+            "peakTier": "HT4"
           }
         }
       }
