@@ -47,9 +47,30 @@
   const searchError = document.getElementById('search-error');
   const particleLayer = document.getElementById('ambient-particles');
   const pageProgress = document.getElementById('page-progress');
+  // Decorative pointer light for Prism, updated at most once per frame.
+  const cursorLight = document.createElement('div');
+  cursorLight.id = 'prism-cursor-light';
+  cursorLight.setAttribute('aria-hidden', 'true');
+  document.body.prepend(cursorLight);
+  let lightFrame = 0;
+  let lightX = 0, lightY = 0;
+  window.addEventListener('pointermove', event => {
+    if (document.body.dataset.design !== 'fancy' || event.pointerType !== 'mouse') return;
+    lightX = event.clientX; lightY = event.clientY;
+    if (lightFrame) return;
+    lightFrame = requestAnimationFrame(() => {
+      lightFrame = 0;
+      cursorLight.style.setProperty('--light-x', lightX + 'px');
+      cursorLight.style.setProperty('--light-y', lightY + 'px');
+      cursorLight.classList.add('is-visible');
+    });
+  }, {passive:true});
+  document.documentElement.addEventListener('pointerleave', () => cursorLight.classList.remove('is-visible'));
+  window.addEventListener('blur', () => cursorLight.classList.remove('is-visible'));
   const DESIGN_STORAGE_KEY = 'itstiers-design';
   function setDesign(isFancy) {
     document.body.dataset.design = isFancy ? 'fancy' : 'classic';
+    if (!isFancy) cursorLight.classList.remove('is-visible');
     designToggle?.setAttribute('aria-pressed', String(isFancy));
     designToggle?.setAttribute('aria-label', `Switch design; currently ${isFancy ? 'Fancy' : 'Classic'}`);
   }
