@@ -2947,3 +2947,51 @@ body[data-design="fancy"] :focus-visible { outline-color: #61f1ca; }
 @media (prefers-reduced-motion: reduce) {
   body[data-design="fancy"] *, body[data-design="fancy"] *::before, body[data-design="fancy"] *::after { animation: none !important; transition: none !important; }
 }
+
+/* Prism refinements */
+body[data-design="fancy"] {
+  background: radial-gradient(ellipse at 12% 12%, #174e4b, transparent 48%),
+    radial-gradient(ellipse at 90% 65%, #352e3c, transparent 46%), #071b20;
+  background-attachment: fixed;
+}
+body[data-design="fancy"] .laaanger-background,
+body[data-design="fancy"] .kit-wrapper {
+  background: transparent; border-color: transparent; box-shadow: none;
+}
+body[data-design="fancy"] .laaanger-background::before { content: none; }
+body[data-design="fancy"] .kit-nav {
+  background: #0a242980; border: 0; border-radius: 0; box-shadow: none;
+}
+body[data-design="fancy"] .first-place .rank1::before { content: none !important; }
+body[data-design="fancy"] .kit-tab,
+body[data-design="fancy"] .kit-item .icon,
+body[data-design="fancy"] .tier-table .tier,
+body[data-design="fancy"] .tier-table .player {
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background .2s ease, filter .2s ease;
+}
+body[data-design="fancy"] .kit-tab:hover,
+body[data-design="fancy"] .kit-tab:focus-visible { transform: translateY(-2px); }
+body[data-design="fancy"] .kit-item:hover .icon,
+body[data-design="fancy"] .kit-item:focus-visible .icon {
+  transform: translateY(-3px) scale(1.12); box-shadow: 0 0 13px #61f1ca77;
+}
+body[data-design="fancy"] .kit-item .icon { transition: transform .2s ease, box-shadow .2s ease; }
+body[data-design="fancy"] .tier-table .player:hover {
+  transform: translateY(-2px); border-color: #61f1ca; box-shadow: 0 4px 15px #61f1ca30;
+}
+body[data-design="fancy"] .tier-table .tier:hover { border-color: #39766b; }
+#prism-cursor-light { display: none; }
+body[data-design="fancy"] #prism-cursor-light {
+  display: block; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(260px circle at var(--light-x, 50%) var(--light-y, 50%), #61f1ca24, #61f1ca0a 45%, transparent 75%);
+  opacity: 0; transition: opacity .3s ease;
+}
+body[data-design="fancy"] #prism-cursor-light.is-visible { opacity: 1; }
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  body[data-design="fancy"] #prism-cursor-light { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-design="fancy"] .kit-tab:hover,
+  body[data-design="fancy"] .kit-item:hover .icon,
+  body[data-design="fancy"] .tier-table .player:hover { transform: none; }
+}
