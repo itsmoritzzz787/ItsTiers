@@ -2178,14 +2178,14 @@
       "tiers": {
         "sword": {
           "tier": "LT3",
-          "peakTier": "LT2"
+          "peakTier": "HT3"
         },
         "pot": {
-          "tier": "HT3",
+          "tier": "LT3",
           "peakTier": "HT3"
         },
         "nethpot": {
-          "tier": "HT3",
+          "tier": "LT3",
           "peakTier": "HT3"
         }
       }
@@ -3633,9 +3633,9 @@
             "awardedAt": "2026-10-04T12:58:59.691Z"
           },
           "og-vanila": {
-            "tier": "HT3",
+            "tier": "LT3",
             "peakTier": "HT3",
-            "awardedAt": "2026-11-28T00:40:11.057Z"
+            "awardedAt": "2026-12-27T02:12:53.893Z"
           }
         }
       },
