@@ -1985,6 +1985,16 @@
       }
     },
     {
+      "minecraft": "RemoteCloud",
+      "region": "EU",
+      "tiers": {
+        "mace": {
+          "tier": "LT4",
+          "peakTier": "LT4"
+        }
+      }
+    },
+    {
       "minecraft": "RemoteContrlol",
       "region": "EU",
       "tiers": {
