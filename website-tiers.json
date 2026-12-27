@@ -1385,7 +1385,7 @@
       "region": "EU",
       "tiers": {
         "sword": {
-          "tier": "HT3",
+          "tier": "LT2",
           "peakTier": "LT2"
         },
         "mace": {
