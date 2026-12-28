@@ -2060,6 +2060,10 @@
         "smp": {
           "tier": "HT5",
           "peakTier": "HT5"
+        },
+        "spearmace": {
+          "tier": "HT3",
+          "peakTier": "HT3"
         }
       }
     },
