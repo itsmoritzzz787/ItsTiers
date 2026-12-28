@@ -1441,6 +1441,16 @@
       }
     },
     {
+      "minecraft": "lilNouuur_",
+      "region": "EU",
+      "tiers": {
+        "sword": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "Lixa_787",
       "region": "EU",
       "tiers": {
