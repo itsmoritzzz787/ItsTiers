@@ -320,6 +320,10 @@
         "smp": {
           "tier": "HT4",
           "peakTier": "HT4"
+        },
+        "spearmace": {
+          "tier": "HT3",
+          "peakTier": "HT3"
         }
       }
     },
