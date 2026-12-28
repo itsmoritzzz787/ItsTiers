@@ -1447,6 +1447,14 @@
         "sword": {
           "tier": "HT3",
           "peakTier": "HT3"
+        },
+        "axe": {
+          "tier": "LT5",
+          "peakTier": "LT5"
+        },
+        "crystal": {
+          "tier": "LT5",
+          "peakTier": "LT5"
         }
       }
     },
