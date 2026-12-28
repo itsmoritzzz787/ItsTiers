@@ -2174,6 +2174,10 @@
         "sword": {
           "tier": "LT2",
           "peakTier": "LT2"
+        },
+        "pot": {
+          "tier": "HT4",
+          "peakTier": "HT4"
         }
       }
     },
