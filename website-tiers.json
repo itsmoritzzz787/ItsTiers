@@ -2172,8 +2172,8 @@
       "region": "EU",
       "tiers": {
         "sword": {
-          "tier": "LT2",
-          "peakTier": "LT2"
+          "tier": "HT2",
+          "peakTier": "HT2"
         },
         "pot": {
           "tier": "HT4",
