@@ -1471,6 +1471,10 @@
         "nethpot": {
           "tier": "LT4",
           "peakTier": "LT4"
+        },
+        "pot": {
+          "tier": "HT4",
+          "peakTier": "HT4"
         }
       }
     },
