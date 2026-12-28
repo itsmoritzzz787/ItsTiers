@@ -1455,6 +1455,22 @@
         "crystal": {
           "tier": "LT5",
           "peakTier": "LT5"
+        },
+        "smp": {
+          "tier": "LT5",
+          "peakTier": "LT5"
+        },
+        "mace": {
+          "tier": "HT5",
+          "peakTier": "HT5"
+        },
+        "uhc": {
+          "tier": "HT5",
+          "peakTier": "HT5"
+        },
+        "nethpot": {
+          "tier": "LT4",
+          "peakTier": "LT4"
         }
       }
     },
@@ -3326,6 +3342,27 @@
             "tier": "HT4",
             "peakTier": "HT4",
             "awardedAt": "2026-12-27T20:41:11.209Z"
+          }
+        }
+      },
+      {
+        "minecraft": "lilNouuur_",
+        "region": "EU",
+        "results": {
+          "creeper": {
+            "tier": "HT5",
+            "peakTier": "HT5",
+            "awardedAt": "2026-12-28T01:19:27.573Z"
+          },
+          "diamond-smp": {
+            "tier": "HT5",
+            "peakTier": "HT5",
+            "awardedAt": "2026-12-28T01:19:34.514Z"
+          },
+          "og-vanila": {
+            "tier": "LT5",
+            "peakTier": "LT5",
+            "awardedAt": "2026-12-28T01:19:47.801Z"
           }
         }
       },
