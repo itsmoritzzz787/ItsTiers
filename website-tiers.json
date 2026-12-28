@@ -1469,8 +1469,8 @@
           "peakTier": "LT5"
         },
         "smp": {
-          "tier": "LT5",
-          "peakTier": "LT5"
+          "tier": "LT3",
+          "peakTier": "LT3"
         },
         "mace": {
           "tier": "LT4",
