@@ -1204,6 +1204,10 @@
         "pot": {
           "tier": "LT4",
           "peakTier": "LT4"
+        },
+        "spearmace": {
+          "tier": "LT4",
+          "peakTier": "LT4"
         }
       }
     },
