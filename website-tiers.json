@@ -1866,6 +1866,16 @@
       }
     },
     {
+      "minecraft": "Officer_Requiem",
+      "region": "EU",
+      "tiers": {
+        "crystal": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "onlyrav__",
       "region": "EU",
       "tiers": {
