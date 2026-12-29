@@ -2831,6 +2831,10 @@
         "smp": {
           "tier": "LT3",
           "peakTier": "HT3"
+        },
+        "axe": {
+          "tier": "LT3",
+          "peakTier": "LT3"
         }
       }
     },
