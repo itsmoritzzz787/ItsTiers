@@ -1832,6 +1832,16 @@
       }
     },
     {
+      "minecraft": "MsCoquette",
+      "region": "EU",
+      "tiers": {
+        "spearmace": {
+          "tier": "HT4",
+          "peakTier": "HT4"
+        }
+      }
+    },
+    {
       "minecraft": "muhOnCeiling",
       "region": "EU",
       "tiers": {
