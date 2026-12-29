@@ -2238,6 +2238,10 @@
         "smp": {
           "tier": "LT3",
           "peakTier": "LT3"
+        },
+        "crystal": {
+          "tier": "HT3",
+          "peakTier": "HT3"
         }
       }
     },
