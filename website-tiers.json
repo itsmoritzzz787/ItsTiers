@@ -68,6 +68,16 @@
       }
     },
     {
+      "minecraft": "_WMX",
+      "region": "EU",
+      "tiers": {
+        "crystal": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "0hKnow",
       "region": "EU",
       "tiers": {
@@ -2149,16 +2159,6 @@
         "sword": {
           "tier": "HT4",
           "peakTier": "HT4"
-        }
-      }
-    },
-    {
-      "minecraft": "Slyc__",
-      "region": "EU",
-      "tiers": {
-        "crystal": {
-          "tier": "LT3",
-          "peakTier": "LT3"
         }
       }
     },
