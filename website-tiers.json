@@ -1017,32 +1017,7 @@
       "minecraft": "ItsMoritzzz",
       "region": "EU",
       "tiers": {
-        "crystal": {
-          "tier": "HT3",
-          "peakTier": "LT2",
-          "retired": true
-        },
-        "mace": {
-          "tier": "HT3",
-          "peakTier": "LT2"
-        },
         "smp": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "pot": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "nethpot": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "uhc": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "axe": {
           "tier": "LT3",
           "peakTier": "LT3"
         }
