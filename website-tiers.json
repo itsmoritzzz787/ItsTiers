@@ -1016,12 +1016,7 @@
     {
       "minecraft": "ItsMoritzzz",
       "region": "EU",
-      "tiers": {
-        "smp": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        }
-      }
+      "tiers": {}
     },
     {
       "minecraft": "ItsWattie",
