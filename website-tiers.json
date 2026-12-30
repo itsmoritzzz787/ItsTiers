@@ -2482,9 +2482,8 @@
           "peakTier": "HT4"
         },
         "sword": {
-          "tier": "LT2",
-          "peakTier": "LT2",
-          "retired": true
+          "tier": "HT2",
+          "peakTier": "HT2"
         }
       }
     },
