@@ -1026,10 +1026,6 @@
           "tier": "LT3",
           "peakTier": "HT3"
         },
-        "spearmace": {
-          "tier": "HT3",
-          "peakTier": "HT3"
-        },
         "mace": {
           "tier": "HT3",
           "peakTier": "LT2"
