@@ -1016,7 +1016,12 @@
     {
       "minecraft": "ItsMoritzzz",
       "region": "EU",
-      "tiers": {}
+      "tiers": {
+        "mace": {
+          "tier": "HT3",
+          "peakTier": "HT3"
+        }
+      }
     },
     {
       "minecraft": "ItsWattie",
