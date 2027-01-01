@@ -88,6 +88,20 @@
       }
     },
     {
+      "minecraft": "0Lenn",
+      "region": "EU",
+      "tiers": {
+        "sword": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "axe": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        }
+      }
+    },
+    {
       "minecraft": "0qd_",
       "region": "EU",
       "tiers": {
