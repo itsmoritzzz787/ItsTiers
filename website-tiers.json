@@ -2697,13 +2697,13 @@
       "minecraft": "xIceFirex",
       "region": "EU",
       "tiers": {
-        "sword": {
-          "tier": "HT4",
-          "peakTier": "HT4"
+        "mace": {
+          "tier": "HT3",
+          "peakTier": "HT3"
         },
-        "smp": {
-          "tier": "HT4",
-          "peakTier": "HT4"
+        "crystal": {
+          "tier": "LT3",
+          "peakTier": "LT3"
         }
       }
     },
@@ -3930,6 +3930,32 @@
             "tier": "LT3",
             "peakTier": "LT3",
             "awardedAt": "2026-09-14T20:44:12.779Z"
+          }
+        }
+      },
+      {
+        "minecraft": "xIceFirex",
+        "region": "EU",
+        "results": {
+          "speed": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2027-01-01T22:20:11.036Z"
+          },
+          "diamond-smp": {
+            "tier": "LT3",
+            "peakTier": "LT3",
+            "awardedAt": "2027-01-01T22:20:18.026Z"
+          },
+          "og-vanila": {
+            "tier": "HT4",
+            "peakTier": "HT4",
+            "awardedAt": "2027-01-01T22:20:34.981Z"
+          },
+          "trident": {
+            "tier": "HT4",
+            "peakTier": "HT4",
+            "awardedAt": "2027-01-01T22:20:42.671Z"
           }
         }
       },
