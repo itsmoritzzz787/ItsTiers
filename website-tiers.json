@@ -2694,6 +2694,20 @@
       }
     },
     {
+      "minecraft": "xIceFirex",
+      "region": "EU",
+      "tiers": {
+        "sword": {
+          "tier": "HT4",
+          "peakTier": "HT4"
+        },
+        "smp": {
+          "tier": "HT4",
+          "peakTier": "HT4"
+        }
+      }
+    },
+    {
       "minecraft": "yC0W",
       "region": "EU",
       "tiers": {
