@@ -1411,6 +1411,7 @@
     },
     {
       "minecraft": "larpqzy",
+      "restricted": true,
       "region": "EU",
       "tiers": {
         "sword": {
@@ -2293,12 +2294,12 @@
     },
     {
       "minecraft": "SonPatrol",
+      "restricted": true,
       "region": "EU",
       "tiers": {
         "sword": {
-          "tier": "LT2",
-          "peakTier": "LT2",
-          "retired": true
+          "tier": "LT3",
+          "peakTier": "LT2"
         },
         "pot": {
           "tier": "LT3",
