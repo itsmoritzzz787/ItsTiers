@@ -1072,6 +1072,10 @@
         "spearmace": {
           "tier": "LT2",
           "peakTier": "LT2"
+        },
+        "nethpot": {
+          "tier": "LT3",
+          "peakTier": "LT3"
         }
       }
     },
