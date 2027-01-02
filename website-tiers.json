@@ -1422,7 +1422,7 @@
       "region": "EU",
       "tiers": {
         "sword": {
-          "tier": "LT2",
+          "tier": "LT3",
           "peakTier": "LT2"
         },
         "mace": {
@@ -1430,7 +1430,7 @@
           "peakTier": "LT3"
         },
         "pot": {
-          "tier": "HT3",
+          "tier": "LT3",
           "peakTier": "HT3"
         },
         "smp": {
@@ -2102,24 +2102,6 @@
       }
     },
     {
-      "minecraft": "RemoteContrlol",
-      "region": "EU",
-      "tiers": {
-        "mace": {
-          "tier": "LT3",
-          "peakTier": "LT3"
-        },
-        "smp": {
-          "tier": "HT5",
-          "peakTier": "HT5"
-        },
-        "spearmace": {
-          "tier": "HT3",
-          "peakTier": "HT3"
-        }
-      }
-    },
-    {
       "minecraft": "rwmx",
       "region": "EU",
       "tiers": {
@@ -2499,6 +2481,24 @@
         "crystal": {
           "tier": "HT4",
           "peakTier": "HT4"
+        }
+      }
+    },
+    {
+      "minecraft": "tooValluable",
+      "region": "EU",
+      "tiers": {
+        "mace": {
+          "tier": "LT3",
+          "peakTier": "LT3"
+        },
+        "smp": {
+          "tier": "HT5",
+          "peakTier": "HT5"
+        },
+        "spearmace": {
+          "tier": "HT3",
+          "peakTier": "HT3"
         }
       }
     },
@@ -3415,9 +3415,9 @@
         "region": "EU",
         "results": {
           "diamond-op": {
-            "tier": "HT3",
+            "tier": "LT3",
             "peakTier": "HT3",
-            "awardedAt": "2026-09-14T20:44:20.351Z"
+            "awardedAt": "2027-01-02T19:24:14.115Z"
           },
           "debuff": {
             "tier": "LT4",
